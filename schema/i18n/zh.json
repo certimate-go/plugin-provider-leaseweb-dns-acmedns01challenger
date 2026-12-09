@@ -1,0 +1,6 @@
+{
+  "plugin.leaseweb-dns.name": "Leaseweb",
+  "plugin.leaseweb-dns.description": "通过 Leaseweb 完成 ACME DNS-01 验证。",
+  "plugin.leaseweb-dns.access.apiKey": "API 密钥",
+  "plugin.leaseweb-dns.config.httpTimeout": "HTTP 超时"
+}

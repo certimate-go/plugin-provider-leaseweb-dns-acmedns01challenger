@@ -1,0 +1,6 @@
+{
+  "plugin.leaseweb-dns.name": "Leaseweb",
+  "plugin.leaseweb-dns.description": "ACME DNS-01 via Leaseweb.",
+  "plugin.leaseweb-dns.access.apiKey": "API key",
+  "plugin.leaseweb-dns.config.httpTimeout": "API request timeout in seconds"
+}

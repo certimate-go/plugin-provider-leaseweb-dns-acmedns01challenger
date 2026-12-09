@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "leaseweb-dns",
+  "access_provider_type": "leaseweb-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "leaseweb-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.leaseweb-dns.name",
+  "description": "ACME DNS-01 via Leaseweb."
+}
